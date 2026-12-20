@@ -1,0 +1,14 @@
+Kamu BUILDER make.fun entry 1, TIDAK submit. Bounty slug: u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5 ("Funniest One-Line Alarm Clock Review", maks 140 char, GitHub-backed).
+Teks final PERSIS satu baris (130 char): Four stars: it wakes me at 6:30, judges me at 6:39, and by 6:48 has told the whole house I am a liar who said 'five more minutes.'
+Judul entry: Four Stars, Liar by 6:48
+Direktori entry BARU: ~/workspace/makefun/alarm-clock-liar-e1a ; kit dir terpisah DI LUAR repo: ~/workspace/makefun/alarm-clock-liar-e1a-kit ; repo publik: shincanx/alarm-clock-liar-e1a
+ALUR WAJIB:
+1. Kalau direktori/repo sudah ada, pakai suffix berikutnya (e1b, e1c...) untuk ketiganya dan laporkan. Download kit FRESH dari https://make.fun/c/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/kit ke kit dir, unpack, baca RULES.txt di kit.
+2. INIT DULU di direktori entry kosong persis RULES (anchor sebelum write pertama; jangan baca .makefun/* sesudah init; freshness.json wajib ter-commit di HEAD final).
+3. Tulis main.py (Python stdlib saja) yang menulis teks final PERSIS satu baris ke os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),'entry.txt') — path entry.txt harus eksplisit. Jalankan dengan MAKEFUN_OUTPUT_DIR ke tmp, verifikasi isi persis + panjang.
+4. EDIT revisi beneran (struktur/komentar, teks final TIDAK berubah), jalankan lagi, verifikasi lagi.
+5. README.md: 3 badge LIVE slug-prefixed persis: https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5.svg , https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/shincanx/<repo>/rank.svg , https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/shincanx/<repo>/reward.svg + link bounty https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5 . Tanpa shields.io.
+6. prompt.txt: tulis instruksi builder ini verbatim (teks tugas yang kamu terima) — tulis sendiri via file write.
+7. Commit semua (termasuk freshness.json, main.py, README.md, prompt.txt). Repo publik + push + About via python3 ~/workspace/makefun/gh-flow.py (cek --help dulu; seed/push/about/verify; homepage https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun).
+Jangan pkill/setsid/nohup. Jangan cetak secret/claim code. Kalau ada flag execution-risk sistem di direktori ini: BERHENTI, laporkan persis, jangan lanjut di direktori itu.
+Laporan akhir: workdir, kitdir, repo, commit SHA penuh, judul, teks final + char count, hasil verifikasi run, status About/push.
